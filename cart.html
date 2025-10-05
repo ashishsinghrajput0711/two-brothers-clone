@@ -1,0 +1,64 @@
+<div id="shopify-section-mini-cart" class="shopify-section shopify-section--mini-cart">
+    <cart-drawer section="mini-cart" id="mini-cart" class="mini-cart drawer drawer--large custom-scrollbar" data-cart-total="0" data-gift-ids=" " data-variants-Ids="">
+        <span class="drawer__overlay"></span>
+
+        <header class="drawer__header">
+            <p class="drawer__title heading h6"><svg focusable="false" width="20" height="19" class="icon icon--header-tote-bag   " viewBox="0 0 20 19">
+      <path d="M3 7H17L18 18H2L3 7Z" fill="none" stroke="currentColor" stroke-width="1.1">
+      </path>
+      <path d="M13 4V4C13 2.34315 11.6569 1 10 1V1C8.34315 1 7 2.34315 7 4V4" fill="none" stroke="currentColor"
+        stroke-width="1.1"></path>
+    </svg>Cart</p>
+
+            <button type="button" class="drawer__close-button tap-area" data-action="close" title="Close"><svg
+      focusable="false"
+      width="14"
+      height="14"
+      class="icon icon--close   "
+      viewBox="0 0 14 14"
+    >
+      <path d="M13 13L1 1M13 1L1 13" stroke="currentColor" stroke-width="1.1" fill="none">
+      </path>
+    </svg></button>
+        </header>
+        <div class="drawer__content drawer__content--center">
+            <p>Your cart is empty</p>
+
+            <div class="button-wrapper">
+                <a href="/collections/all" class="button button--primary">Start shopping</a>
+            </div>
+        </div>
+        <openable-element id="mini-cart-note" class="mini-cart__order-note">
+            <span class="openable__overlay"></span>
+            <label for="cart[note]" class="mini-cart__order-note-title heading heading--xsmall">Add order note</label>
+            <textarea is="cart-note" name="note" id="cart[note]" rows="3" aria-owns="order-note-toggle" class="input__field input__field--textarea" placeholder="How can we help you?"></textarea>
+            <button type="button" data-action="close" class="form__submit form__submit--closer button button--secondary">
+        Save
+      </button>
+        </openable-element>
+    </cart-drawer>
+
+    <style>
+        .gokwik_checkout_btn_ab {
+            display: none;
+        }
+    </style>
+
+
+    <style>
+        #shopify-section-mini-cart .shipping-progress-bar__icon {
+            transform: scalex(-1);
+            height: 33px;
+            width: 73px;
+            object-fit: cover;
+        }
+
+        @media screen and (max-width: 749px) {
+            #shopify-section-mini-cart .shipping-progress-bar__icon {
+                width: 50px;
+                top: -22px;
+                left: 90%;
+            }
+        }
+    </style>
+</div>
